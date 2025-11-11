@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-
+//qeiuwhiuqw/
 export default function Aimonitoring() {
   const mapRef = useRef(null);
   const markerRef = useRef(null);
